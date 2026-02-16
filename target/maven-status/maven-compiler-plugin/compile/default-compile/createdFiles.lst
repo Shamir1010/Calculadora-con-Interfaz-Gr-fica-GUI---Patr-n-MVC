@@ -1,0 +1,6 @@
+com\mycompany\Model\MCalc.class
+com\mycompany\View\VCalc.class
+com\mycompany\mvccalculadoragui\MVCCalculadoraGUI.class
+com\mycompany\Controller\CtrCalc.class
+com\mycompany\View\VCalc$2.class
+com\mycompany\View\VCalc$1.class
